@@ -44,3 +44,4 @@ The most important aspect of the event handler is the subscription publication. 
 
 Here is a diagram depicting this process:
 
+![Thorium Data](https://image.ibb.co/gjYaKF/Thorium_Data.png)
