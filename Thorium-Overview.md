@@ -30,7 +30,7 @@ Thorium uses a unique vocabulary:
 * **Asset**: an image associated with some information in the simulation. Organized in Folders and Containers. Examples include Sensor Contacts, Ship Images, Comm Images, etc.
 
 
-* Please open an issue if you find another term that needs a definition *
+*Please open an issue if you find another term that needs a definition*
 
 ## Event Sourcing
 
