@@ -8,7 +8,7 @@ This wiki is devoted to resources which can be useful for developing Thorium. I'
 
 - [Overview of Thorium](../Thorium-Overview)
 - [GraphQL and GraphiQL](graphql.md)
-- [Creating a new system in the server](new-backend-system.md)
+- [Creating a new system in the server](../New-Backend-System)
 - [Creating a new card](new-card.md)
 - [Creating a new core control](new-core.md)
 - [Creating a new core layout](new-core-layout.md)
